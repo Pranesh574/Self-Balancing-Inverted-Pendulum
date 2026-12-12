@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "author": "Pranesh MUGKUNDHAN",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-v1", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-mpu6050", "id": "imu", "top": -110, "left": 180, "attrs": {} },
+    { "type": "wokwi-servo", "id": "servoL", "top": 36.4, "left": 240, "attrs": {} },
+    { "type": "wokwi-servo", "id": "servoR", "top": 170, "left": 240, "attrs": {} },
+    { "type": "wokwi-ky-040", "id": "enc", "top": 270, "left": 60, "attrs": {} }
+  ],
+  "connections": [
+    [ "esp:TX0", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX0", "$serialMonitor:TX", "", [] ],
+    [ "esp:D21", "imu:SDA", "green", [ "h0" ] ],
+    [ "esp:D22", "imu:SCL", "blue", [ "h0" ] ],
+    [ "esp:3V3", "imu:VCC", "red", [ "h0" ] ],
+    [ "esp:GND.1", "imu:GND", "black", [ "h0" ] ],
+    [ "esp:D18", "servoL:PWM", "orange", [ "h0" ] ],
+    [ "esp:D19", "servoR:PWM", "yellow", [ "h0" ] ],
+    [ "esp:D25", "enc:CLK", "cyan", [ "h0" ] ],
+    [ "esp:D26", "enc:DT", "purple", [ "h0" ] ],
+    [ "esp:D27", "enc:SW", "white", [ "h0" ] ],
+    [ "esp:3V3", "enc:VCC", "red", [ "h0" ] ],
+    [ "esp:GND.1", "enc:GND", "black", [ "h0" ] ]
+  ],
+  "dependencies": {}
+}
