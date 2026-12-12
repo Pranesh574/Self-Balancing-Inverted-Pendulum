@@ -2,7 +2,7 @@
 
 An ESP32-based self-balancing inverted pendulum controller built and simulated in **Wokwi**. This project uses an **MPU6050** IMU for real-time tilt estimation via a complementary filter, dual servo actuators for stabilization, and a **rotary encoder** for live on-the-fly PID gain tuning.
 
-🔗 **[Run Live Simulation on Wokwi](https://wokwi.com)**
+🔗 **[Run Live Simulation on Wokwi](https://wokwi.com/projects/483123195403541505)**
 
 ---
 
